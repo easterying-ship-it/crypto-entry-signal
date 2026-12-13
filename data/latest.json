@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2026-12-12T14:58:28Z",
- "generated_at_bj": "2026-12-12 22:58",
+ "generated_at_utc": "2026-12-13T13:43:28Z",
+ "generated_at_bj": "2026-12-13 21:43",
  "levels": {
   "hold": 80000,
   "confirm": 83000,
@@ -9,14 +9,14 @@
   "set_on": "2026-09-20"
  },
  "price": {
-  "btc": 48023,
-  "btc_24h_pct": 4.93,
-  "eth": 1471.86,
-  "eth_24h_pct": 3.85
+  "btc": 47879,
+  "btc_24h_pct": 0.11,
+  "eth": 1478.62,
+  "eth_24h_pct": 0.79
  },
  "positioning": {
-  "funding_8h_pct": 0.0012,
-  "funding_annualized_pct": 1.3,
+  "funding_8h_pct": 0.0004,
+  "funding_annualized_pct": 0.4,
   "funding_source": "okx"
  },
  "flows": {
@@ -74,8 +74,8 @@
     "total_musd": -3.0
    }
   ],
-  "stablecoin_total_bn": 282.6,
-  "stablecoin_wow_pct": 0.99
+  "stablecoin_total_bn": 282.7,
+  "stablecoin_wow_pct": 1.33
  },
  "macro": {
   "us10y": 4.895,
@@ -86,15 +86,15 @@
   "dxy_asof": "2026-12-11",
   "wti": 76.95,
   "wti_chg_pct": "-6.06%",
-  "wti_asof": "2026-12-12T18:40:58.000-0500",
+  "wti_asof": "2026-12-12",
   "gold": 3753.4,
   "gold_chg_pct": "+0.20%",
-  "gold_asof": "2026-12-12T18:40:58.000-0500",
+  "gold_asof": "2026-12-12",
   "source": "cnbc",
   "events_days_left": {
-   "FOMC": -46,
-   "CPI(9月数据)": -59,
-   "期权到期": 13
+   "FOMC": -47,
+   "CPI(9月数据)": -60,
+   "期权到期": 12
   },
   "events_dates": {
    "FOMC": "2026-10-27",
@@ -105,7 +105,7 @@
  "sentiment": {
   "fear_greed": 7,
   "label": "Extreme Fear",
-  "fear_greed_prev": 5
+  "fear_greed_prev": 7
  },
  "errors": [
   "https://api.binance.com/api/v3/klines -> HTTP 451",
