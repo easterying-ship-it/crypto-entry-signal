@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2026-12-15T19:44:13Z",
- "generated_at_bj": "2026-12-16 03:44",
+ "generated_at_utc": "2026-12-16T11:51:17Z",
+ "generated_at_bj": "2026-12-16 19:51",
  "levels": {
   "hold": 80000,
   "confirm": 83000,
@@ -9,14 +9,14 @@
   "set_on": "2026-09-20"
  },
  "price": {
-  "btc": 45564,
-  "btc_24h_pct": -2.58,
-  "eth": 1409.42,
-  "eth_24h_pct": -2.67
+  "btc": 43895,
+  "btc_24h_pct": -3.23,
+  "eth": 1373.51,
+  "eth_24h_pct": -0.86
  },
  "positioning": {
-  "funding_8h_pct": 0.0094,
-  "funding_annualized_pct": 10.3,
+  "funding_8h_pct": 0.0046,
+  "funding_annualized_pct": 5.0,
   "funding_source": "okx"
  },
  "flows": {
@@ -43,11 +43,11 @@
    },
    {
     "date": "15 Dec 2026",
-    "total_musd": 0.0
+    "total_musd": -250.8
    }
   ],
   "btc_pos_streak_days": 0,
-  "btc_neg_streak_days": 0,
+  "btc_neg_streak_days": 4,
   "eth_etf_daily_musd": [
    {
     "date": "08 Dec 2026",
@@ -71,30 +71,30 @@
    },
    {
     "date": "15 Dec 2026",
-    "total_musd": 0.0
+    "total_musd": 14.0
    }
   ],
   "stablecoin_total_bn": 282.4,
-  "stablecoin_wow_pct": 0.82
+  "stablecoin_wow_pct": 0.44
  },
  "macro": {
-  "us10y": 4.837,
-  "us10y_chg_pct": "-0.4528%",
-  "us10y_asof": "2026-12-15T14:43:06.000-0500",
-  "dxy": 105.739,
-  "dxy_chg_pct": "-0.17%",
-  "dxy_asof": "2026-12-15T14:44:14.000-0500",
-  "wti": 76.09,
-  "wti_chg_pct": "-1.84%",
-  "wti_asof": "2026-12-15T14:34:14.000-0500",
-  "gold": 3735.0,
-  "gold_chg_pct": "+1.23%",
-  "gold_asof": "2026-12-15T14:34:09.000-0500",
+  "us10y": 4.843,
+  "us10y_chg_pct": "+0.0827%",
+  "us10y_asof": "2026-12-16T06:51:08.000-0500",
+  "dxy": 106.332,
+  "dxy_chg_pct": "+0.58%",
+  "dxy_asof": "2026-12-16T06:51:19.000-0500",
+  "wti": 76.9,
+  "wti_chg_pct": "+1.08%",
+  "wti_asof": "2026-12-16T06:41:17.000-0500",
+  "gold": 3681.5,
+  "gold_chg_pct": "-1.51%",
+  "gold_asof": "2026-12-16T06:41:10.000-0500",
   "source": "cnbc",
   "events_days_left": {
-   "FOMC": -49,
-   "CPI(9月数据)": -62,
-   "期权到期": 10
+   "FOMC": -50,
+   "CPI(9月数据)": -63,
+   "期权到期": 9
   },
   "events_dates": {
    "FOMC": "2026-10-27",
@@ -103,9 +103,9 @@
   }
  },
  "sentiment": {
-  "fear_greed": 5,
+  "fear_greed": 6,
   "label": "Extreme Fear",
-  "fear_greed_prev": 6
+  "fear_greed_prev": 5
  },
  "errors": [
   "https://api.binance.com/api/v3/klines -> HTTP 451",
