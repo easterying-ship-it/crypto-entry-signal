@@ -1,0 +1,116 @@
+{
+ "generated_at_utc": "2026-12-20T05:28:39Z",
+ "generated_at_bj": "2026-12-20 13:28",
+ "levels": {
+  "hold": 80000,
+  "confirm": 83000,
+  "stop": 75000,
+  "ath": 126110,
+  "set_on": "2026-09-20"
+ },
+ "price": {
+  "btc": 46314,
+  "btc_24h_pct": -1.27,
+  "eth": 1540.3,
+  "eth_24h_pct": -0.87
+ },
+ "positioning": {
+  "funding_8h_pct": 0.0056,
+  "funding_annualized_pct": 6.2,
+  "funding_source": "okx"
+ },
+ "flows": {
+  "btc_etf_daily_musd": [
+   {
+    "date": "11 Dec 2026",
+    "total_musd": -197.2
+   },
+   {
+    "date": "14 Dec 2026",
+    "total_musd": -293.2
+   },
+   {
+    "date": "15 Dec 2026",
+    "total_musd": -250.8
+   },
+   {
+    "date": "16 Dec 2026",
+    "total_musd": -281.6
+   },
+   {
+    "date": "17 Dec 2026",
+    "total_musd": -89.4
+   },
+   {
+    "date": "18 Dec 2026",
+    "total_musd": 12.6
+   }
+  ],
+  "btc_pos_streak_days": 1,
+  "btc_neg_streak_days": 0,
+  "eth_etf_daily_musd": [
+   {
+    "date": "11 Dec 2026",
+    "total_musd": -3.0
+   },
+   {
+    "date": "14 Dec 2026",
+    "total_musd": -46.5
+   },
+   {
+    "date": "15 Dec 2026",
+    "total_musd": 14.0
+   },
+   {
+    "date": "16 Dec 2026",
+    "total_musd": -12.0
+   },
+   {
+    "date": "17 Dec 2026",
+    "total_musd": 49.2
+   },
+   {
+    "date": "18 Dec 2026",
+    "total_musd": 43.0
+   }
+  ],
+  "stablecoin_total_bn": 280.9,
+  "stablecoin_wow_pct": -0.46
+ },
+ "macro": {
+  "us10y": 4.985,
+  "us10y_chg_pct": "+0.2816%",
+  "us10y_asof": "2026-12-18T17:05:00.000-0500",
+  "dxy": 106.441,
+  "dxy_chg_pct": "+0.37%",
+  "dxy_asof": "2026-12-18",
+  "wti": 81.6,
+  "wti_chg_pct": "+0.11%",
+  "wti_asof": "2026-12-19",
+  "gold": 3675.1,
+  "gold_chg_pct": "-1.59%",
+  "gold_asof": "2026-12-19",
+  "source": "cnbc",
+  "events_days_left": {
+   "FOMC": -54,
+   "CPI(9月数据)": -67,
+   "期权到期": 5
+  },
+  "events_dates": {
+   "FOMC": "2026-10-27",
+   "CPI(9月数据)": "2026-10-14",
+   "期权到期": "2026-12-25"
+  }
+ },
+ "sentiment": {
+  "fear_greed": 13,
+  "label": "Extreme Fear",
+  "fear_greed_prev": 12
+ },
+ "errors": [
+  "https://api.binance.com/api/v3/klines -> HTTP 451",
+  "https://fapi.binance.com/fapi/v1/premiumIndex -> HTTP 451",
+  "https://fapi.binance.com/futures/data/openInterestHist -> HTTP 451",
+  "https://fapi.binance.com/futures/data/globalLongShortAccountRatio -> HTTP 451"
+ ]
+}
