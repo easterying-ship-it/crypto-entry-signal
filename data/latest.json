@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2027-01-01T07:26:21Z",
- "generated_at_bj": "2027-01-01 15:26",
+ "generated_at_utc": "2027-01-02T06:54:57Z",
+ "generated_at_bj": "2027-01-02 14:54",
  "levels": {
   "hold": 80000,
   "confirm": 83000,
@@ -9,14 +9,14 @@
   "set_on": "2026-09-20"
  },
  "price": {
-  "btc": 49293,
-  "btc_24h_pct": -3.25,
-  "eth": 1597.47,
-  "eth_24h_pct": -2.67
+  "btc": 46898,
+  "btc_24h_pct": -4.95,
+  "eth": 1524.28,
+  "eth_24h_pct": -4.86
  },
  "positioning": {
-  "funding_8h_pct": 0.0055,
-  "funding_annualized_pct": 6.0,
+  "funding_8h_pct": 0.0031,
+  "funding_annualized_pct": 3.4,
   "funding_source": "okx"
  },
  "flows": {
@@ -43,11 +43,11 @@
    },
    {
     "date": "31 Dec 2026",
-    "total_musd": 0.0
+    "total_musd": -32.4
    }
   ],
   "btc_pos_streak_days": 0,
-  "btc_neg_streak_days": 0,
+  "btc_neg_streak_days": 1,
   "eth_etf_daily_musd": [
    {
     "date": "23 Dec 2026",
@@ -71,11 +71,11 @@
    },
    {
     "date": "31 Dec 2026",
-    "total_musd": -15.1
+    "total_musd": -19.4
    }
   ],
-  "stablecoin_total_bn": 279.8,
-  "stablecoin_wow_pct": 0.12
+  "stablecoin_total_bn": 280.0,
+  "stablecoin_wow_pct": 0.17
  },
  "macro": {
   "us10y": 5.2,
@@ -86,15 +86,15 @@
   "dxy_asof": "2026-12-31",
   "wti": 80.64,
   "wti_chg_pct": "+5.61%",
-  "wti_asof": "2026-12-31",
+  "wti_asof": "2027-01-01",
   "gold": 3588.9,
   "gold_chg_pct": "+1.56%",
-  "gold_asof": "2026-12-31",
+  "gold_asof": "2027-01-01",
   "source": "cnbc",
   "events_days_left": {
-   "FOMC": -66,
-   "CPI(9月数据)": -79,
-   "期权到期": 28
+   "FOMC": -67,
+   "CPI(9月数据)": -80,
+   "期权到期": 27
   },
   "events_dates": {
    "FOMC": "2026-10-27",
@@ -103,7 +103,7 @@
   }
  },
  "sentiment": {
-  "fear_greed": 19,
+  "fear_greed": 12,
   "label": "Extreme Fear",
   "fear_greed_prev": 19
  },
